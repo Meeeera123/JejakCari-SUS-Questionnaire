@@ -2,6 +2,6 @@
 
 The questionnaire used to rate the usability of the JejakCari app.
 
-**Open the questionnaire:** [JejakCari-SUS-Questionnaire.pdf](JejakCari-SUS-Questionnaire.pdf)
+**Answer the questionnaire:** https://docs.google.com/forms/d/e/1FAIpQLSdvMni61cWHUSYvx7IzT2iuY8sNEME2-P9m5KTATbvR52u32A/viewform
 
-The form asks participants to rate fourteen statements (1 = strongly disagree, 5 = strongly agree) and answer one open question.
+A printable copy is in [JejakCari-SUS-Questionnaire.pdf](JejakCari-SUS-Questionnaire.pdf). Answers are submitted through the form.
